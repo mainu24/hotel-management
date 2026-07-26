@@ -10,7 +10,7 @@ A simple full-stack CRUD application for managing hotel records, built with:
 
 ![App Screenshot](hotel pic.png)
 
-> Place your `image.png` screenshot in the same folder as this README so it renders correctly.
+> Place your `https://github.com/mainu24/hotel-management/blob/main/hotel%20pic.png` screenshot in the same folder as this README so it renders correctly.
 
 ## ✨ Features
 
