@@ -1,4 +1,4 @@
-# Hotels App 🏨
+<img width="1919" height="742" alt="hotel pic" src="https://github.com/user-attachments/assets/8dba2e8e-3533-4665-aec7-149bdb93b7a8" /><img width="1919" height="742" alt="hotel pic" src="https://github.com/user-attachments/assets/7d03bf02-6eda-494d-be93-718f0a0fdf3c" /># Hotels App 🏨
 
 A simple full-stack CRUD application for managing hotel records, built with:
 
@@ -9,8 +9,10 @@ A simple full-stack CRUD application for managing hotel records, built with:
 ## 📸 Screenshot
 
 ![App Screenshot](hotel pic.png)
+`https://github.com/mainu24/hotel-management/blob/main/hotel%20pic.png`
 
-> Place your `https://github.com/mainu24/hotel-management/blob/main/hotel%20pic.png` screenshot in the same folder as this README so it renders correctly.
+<img width="1919" height="742" alt="hotel pic" src="https://github.com/user-attachments/assets/58915029-fdd1-4c70-a0a5-20512ea19ead" />
+
 
 ## ✨ Features
 
